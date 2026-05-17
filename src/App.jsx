@@ -1,10 +1,10 @@
 import "./App.css";
-import Pagination from "./Componant/Pegination/Pegination"
+import Chipinput from "./Componant/ChipInput/Chipinput";
 
 function App() {
   return (
     <>
-      <Pagination />
+          <Chipinput />
     </>
   );
 }

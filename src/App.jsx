@@ -1,10 +1,9 @@
 import "./App.css";
-import Chipinput from "./Componant/ChipInput/Chipinput";
-
+import Pegination from "./Componant/Pegination/Pegination";
 function App() {
   return (
     <>
-          <Chipinput />
+          <Pegination />
     </>
   );
 }

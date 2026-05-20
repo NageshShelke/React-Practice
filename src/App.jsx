@@ -1,9 +1,10 @@
 import "./App.css";
-import Pegination from "./Componant/Pegination/Pegination";
+import Accordion from "./Componant/Accordion/Accordion";
+
 function App() {
   return (
     <>
-          <Pegination />
+          <Accordion />
     </>
   );
 }

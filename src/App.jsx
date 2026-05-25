@@ -1,10 +1,10 @@
 import "./App.css";
-import Accordion from "./Componant/Accordion/Accordion";
+import TabComponent from "./Componant/TabComponent/TabComponent";
 
 function App() {
   return (
     <>
-          <Accordion />
+          <TabComponent />
     </>
   );
 }
